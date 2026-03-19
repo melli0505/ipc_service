@@ -1,0 +1,6 @@
+west:
+  command: C:\ncs\toolchains\fd21892d0f\opt\bin\Scripts\west build --build-dir c:/ncs/v3.2.3/nrf/samples/ipc/ipc_service/build
+    c:/ncs/v3.2.3/nrf/samples/ipc/ipc_service --pristine --board nrf54l15dk/nrf54l05/cpuapp
+    --sysbuild -- -DCONFIG_DEBUG_THREAD_INFO=y
+  topdir: c:\ncs\v3.2.3
+  version: 1.4.0
